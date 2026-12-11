@@ -1,0 +1,7 @@
+{
+  "name": "AI-Powered Smart Healthcare Assistant",
+  "description": "A comprehensive blue-and-white clinical healthcare platform featuring an AI Healthcare Chatbot, Symptom Checker, Medicine Reminders, Health Dashboard, Doctor Consultation, Appointment Booking, and Emergency Help.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
